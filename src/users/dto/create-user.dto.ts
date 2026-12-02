@@ -9,6 +9,6 @@ export class CreateUserDto {
   email: string;
 
   @IsString()
-  @MinLength(60)
+  @MinLength(8)
   password: string;
 }

@@ -8,7 +8,7 @@ async function bootstrap() {
   });
   app.useGlobalPipes(
     new ValidationPipe({
-      whitelistt: true,
+      whitelist: true,
       transform: true,
     }),
   );
